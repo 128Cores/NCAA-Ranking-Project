@@ -1,0 +1,139 @@
+Conference,Division,Team,Conf_W,Conf_L,Conf_PF,Conf_PA,Overall_W,Overall_L,Overall_PF,Overall_PA,Streak,Home_W,Home_L,Away_W,Away_L
+American,,Texas-San Antonio,7,1,238,206,11,2,418,361,W4,7,0,4,2
+American,,North Texas,6,2,307,228,8,5,503,388,L1,6,0,2,5
+American,,Army,5,3,222,197,6,5,331,255,W1,3,3,3,2
+American,,East Carolina,5,3,159,173,7,5,255,274,L1,4,2,3,3
+American,,Florida Atlantic,5,3,312,280,8,4,460,383,W2,6,0,2,4
+American,,Memphis,5,3,321,222,8,4,455,326,L2,5,1,3,3
+American,,Navy,4,4,265,270,5,6,329,334,W3,4,1,1,4
+American,,Tulane,4,4,187,245,6,6,262,338,L1,4,2,2,4
+American,,Tulsa,4,4,305,207,7,5,400,268,L1,4,2,3,3
+American,,Alabama-Birmingham,4,4,161,169,6,6,257,266,L2,5,1,1,5
+American,,South Florida,3,5,201,213,7,5,322,247,W1,5,2,2,3
+American,,Temple,2,6,181,229,3,9,296,353,W1,1,6,2,3
+American,,Charlotte,1,7,155,288,1,11,233,432,L5,0,6,1,5
+American,,Rice,1,7,180,267,2,10,256,388,L1,1,5,1,5
+ACC,,Miami (Florida),9,0,361,188,11,2,545,263,L1,7,0,4,1
+ACC,,Wake Forest,8,1,367,134,12,1,554,217,W10,5,1,6,0
+ACC,,Louisville,7,2,328,203,8,4,446,281,L1,5,1,3,2
+ACC,,Clemson,5,3,161,158,8,4,251,233,W2,4,3,4,1
+ACC,,Southern Methodist,5,4,284,256,7,5,377,314,L3,6,1,1,4
+ACC,,Stanford,5,4,224,328,7,5,302,420,W3,5,1,2,4
+ACC,,Virginia,5,4,219,208,7,5,347,252,W3,6,1,1,3
+ACC,,Duke,4,5,229,167,7,5,339,204,L3,4,2,3,3
+ACC,,Boston College,3,5,170,232,5,7,242,344,L1,4,2,1,5
+ACC,,Florida State,3,5,198,219,5,7,312,319,L2,3,4,2,3
+ACC,,North Carolina,3,5,203,197,6,6,317,268,W1,2,4,3,2
+ACC,,California,3,6,169,290,4,8,273,381,W1,3,4,1,4
+ACC,,North Carolina State,3,6,180,261,5,7,325,327,L1,4,3,1,4
+ACC,,Pittsburgh,3,6,194,256,6,6,324,277,L3,5,2,1,4
+ACC,,Syracuse,3,6,205,243,5,7,330,339,L2,2,4,3,3
+ACC,,Virginia Tech,3,6,211,270,6,6,363,320,L4,3,3,3,3
+ACC,,Georgia Tech,2,6,183,276,3,9,264,409,L2,2,5,1,4
+Big Ten,,Indiana,7,2,239,150,11,2,415,187,W2,7,1,3,1
+Big Ten,,Iowa,7,2,232,128,10,2,343,141,W5,6,1,4,1
+Big Ten,,California-Los Angeles,7,2,250,170,10,3,371,235,L3,6,1,4,1
+Big Ten,,Southern California,6,3,255,220,9,3,385,276,W2,6,1,3,2
+Big Ten,,Oregon,6,3,261,180,8,4,410,246,L1,5,2,3,2
+Big Ten,,Wisconsin,6,3,208,124,8,4,311,184,W2,6,0,2,3
+Big Ten,,Ohio State,6,3,284,185,8,4,422,215,W1,6,1,2,3
+Big Ten,,Washington,5,4,230,222,8,4,318,262,W3,4,3,4,1
+Big Ten,,Nebraska,4,5,202,173,7,5,341,208,L1,5,2,2,3
+Big Ten,,Northwestern,4,5,226,200,7,5,346,239,W1,6,1,1,4
+Big Ten,,Penn State,4,5,226,217,7,5,353,239,W1,4,3,3,2
+Big Ten,,Illinois,4,5,187,230,6,6,304,294,L3,4,3,2,3
+Big Ten,,Minnesota,4,5,146,233,6,6,259,285,L1,5,2,1,4
+Big Ten,,Michigan,3,6,119,199,6,6,201,238,L1,5,3,1,3
+Big Ten,,Maryland,2,7,194,316,4,8,320,365,L2,2,5,2,3
+Big Ten,,Michigan State,2,7,145,245,4,8,220,299,W1,2,5,2,3
+Big Ten,,Purdue,2,7,206,296,3,9,296,402,L6,2,5,1,4
+Big Ten,,Rutgers,2,7,178,300,3,9,278,372,L1,1,6,2,3
+Big 12,,Utah,9,0,327,207,13,0,503,264,W13,7,0,5,0
+Big 12,,Texas Tech,8,1,341,233,11,2,491,315,L1,7,0,4,1
+Big 12,,Brigham Young,7,2,248,170,10,2,380,224,W3,7,0,3,2
+Big 12,,Arizona,6,3,313,220,9,3,424,268,W2,6,1,3,2
+Big 12,,Houston,6,3,263,238,9,3,415,292,W2,6,0,3,3
+Big 12,,Oklahoma State,6,3,393,316,8,4,501,371,W2,5,1,3,3
+Big 12,,Arizona State,4,5,210,264,6,6,330,331,L2,4,2,1,4
+Big 12,,Baylor,4,5,235,192,6,6,331,231,L3,4,2,2,3
+Big 12,,Iowa State,4,5,253,308,6,6,359,341,W1,6,1,0,5
+Big 12,,Central Florida,4,5,236,276,6,6,360,324,L1,5,2,1,4
+Big 12,,Cincinnati,3,6,224,320,6,6,355,376,L1,5,1,0,5
+Big 12,,Colorado,3,6,222,275,5,7,295,350,W1,4,2,1,5
+Big 12,,Texas Christian,3,6,174,209,5,7,278,238,L2,4,3,1,3
+Big 12,,Kansas,2,7,251,273,4,8,378,317,L2,3,3,1,4
+Big 12,,West Virginia,2,7,287,376,5,7,408,434,L4,3,4,1,3
+Big 12,,Kansas State,1,8,204,304,4,8,340,334,L6,4,3,0,5
+Conference USA,,Liberty,8,0,303,113,11,2,442,208,L1,6,1,5,1
+Conference USA,,Jacksonville State,7,1,225,145,10,3,359,258,W3,6,0,4,3
+Conference USA,,Kennesaw State,5,3,235,215,6,6,322,305,W5,3,3,3,3
+Conference USA,,Middle Tennessee State,5,3,254,253,7,5,345,370,W2,5,1,2,4
+Conference USA,,Delaware,4,4,260,238,6,6,353,336,L1,4,2,2,4
+Conference USA,,Florida International,3,5,170,200,5,7,242,258,W1,5,1,0,6
+Conference USA,,Missouri State,3,5,195,240,4,8,291,368,L2,4,2,0,6
+Conference USA,,Western Kentucky,3,5,205,240,4,8,291,404,L2,3,2,1,6
+Conference USA,,New Mexico State,2,6,167,231,3,9,272,350,L5,2,4,1,5
+Conference USA,,Sam Houston,0,8,98,237,1,11,209,333,L9,1,5,0,6
+FBS Independents,,Notre Dame,0,0,0,0,11,1,471,158,W5,6,0,3,1
+FBS Independents,,Connecticut,0,0,0,0,7,5,388,293,W3,4,3,3,2
+Mid American,,Buffalo,7,1,215,138,9,4,316,288,L1,5,1,4,2
+Mid American,,Toledo,7,1,223,147,11,2,413,267,W7,6,1,4,1
+Mid American,,Miami (Ohio),6,2,215,162,8,4,329,284,W3,4,2,4,1
+Mid American,,Ohio,6,2,227,167,8,4,348,291,L1,5,1,3,3
+Mid American,,Western Michigan,6,2,240,162,8,4,336,242,L1,4,2,4,2
+Mid American,,Central Michigan,4,4,197,161,6,6,244,271,W1,4,2,1,4
+Mid American,,Eastern Michigan,4,4,176,193,5,7,243,312,W1,3,2,2,4
+Mid American,,Bowling Green,3,5,173,179,3,9,206,324,L2,2,4,1,5
+Mid American,,Massachusetts,3,5,166,190,6,6,292,270,W1,3,3,3,3
+Mid American,,Ball State,2,6,178,224,3,9,251,393,L4,2,3,1,6
+Mid American,,Kent State,2,6,131,185,3,9,172,345,L4,3,2,0,7
+Mid American,,Akron,1,7,151,255,2,10,229,382,L1,1,5,1,5
+Mid American,,Sacramento State,1,7,112,241,2,10,190,337,L3,2,4,0,6
+Mountain West,,New Mexico,7,1,238,109,11,2,424,182,W3,6,1,5,1
+Mountain West,,North Dakota State,6,2,203,128,10,3,370,206,L1,6,0,4,3
+Mountain West,,Nevada-Las Vegas,6,2,210,172,8,4,314,284,W3,4,2,4,2
+Mountain West,,Wyoming,6,2,197,162,7,5,251,251,L2,4,2,3,3
+Mountain West,,Air Force,5,3,246,185,9,3,353,241,L1,6,1,3,2
+Mountain West,,Nevada,4,4,169,173,5,7,245,261,L1,3,3,2,4
+Mountain West,,San Jose State,3,6,172,197,5,8,265,306,L3,2,5,3,3
+Mountain West,,Hawaii,2,6,136,161,4,8,220,260,W1,2,4,2,4
+Mountain West,,Northern Illinois,1,7,157,269,1,11,212,414,W1,1,4,0,7
+Mountain West,,Texas-El Paso,0,8,94,273,1,11,169,419,L10,1,5,0,6
+Pac-12,,Boise State,6,1,282,205,11,2,494,335,W2,6,1,5,1
+Pac-12,,Texas State,5,2,281,191,7,5,457,363,L1,6,1,1,4
+Pac-12,,San Diego State,5,2,198,227,6,7,321,390,L2,5,1,1,6
+Pac-12,,Oregon State,4,3,285,220,7,5,452,322,W2,4,2,3,3
+Pac-12,,Fresno State,3,4,212,188,6,6,335,302,L1,4,2,2,4
+Pac-12,,Utah State,3,4,137,158,5,7,226,277,W1,5,1,0,6
+Pac-12,,Washington State,1,6,169,197,3,9,278,310,W1,3,3,0,6
+Pac-12,,Colorado State,1,6,210,388,3,9,399,574,L5,3,4,0,5
+SEC,,Georgia,8,1,319,130,12,1,549,170,W6,6,1,4,0
+SEC,,Tennessee,7,2,224,126,10,2,367,168,W4,6,1,4,1
+SEC,,Texas,7,2,250,151,10,3,380,221,L1,6,1,4,0
+SEC,,Alabama,6,3,283,173,9,3,428,219,L1,5,2,4,1
+SEC,,Oklahoma,6,3,210,205,8,4,285,228,W4,4,2,3,2
+SEC,,Florida,5,4,229,265,8,4,373,299,W3,4,2,4,1
+SEC,,Mississippi,5,4,280,228,8,4,421,292,W2,6,1,1,3
+SEC,,Kentucky,5,4,207,247,8,4,321,302,W1,5,2,3,2
+SEC,,Auburn,5,4,230,245,8,4,349,286,W4,4,2,3,2
+SEC,,Louisiana State,4,5,234,180,7,5,393,218,W1,5,2,2,3
+SEC,,Missouri,4,5,233,225,7,5,352,277,L1,5,2,2,3
+SEC,,South Carolina,4,5,222,270,6,6,341,300,L3,4,3,2,3
+SEC,,Mississippi State,2,7,162,306,5,7,296,348,L1,3,4,2,3
+SEC,,Arkansas,2,7,152,260,4,8,227,323,L2,3,4,1,4
+SEC,,Texas A&M,1,8,116,214,4,8,255,234,L5,4,3,0,5
+SEC,,Vanderbilt,1,8,154,280,4,8,252,346,L3,3,4,1,4
+Sun Belt,East,Georgia Southern,7,1,266,109,9,4,400,221,W7,5,2,4,2
+Sun Belt,East,James Madison,6,2,339,174,9,3,494,249,W1,5,1,4,2
+Sun Belt,East,Appalachian State,4,4,148,183,7,5,287,272,L1,4,2,3,3
+Sun Belt,East,Marshall,4,4,178,221,7,5,272,351,W2,4,2,3,3
+Sun Belt,East,Coastal Carolina,3,5,184,253,4,8,284,347,L2,2,4,2,4
+Sun Belt,East,Georgia State,2,6,237,253,5,7,392,338,L3,3,3,2,4
+Sun Belt,East,Old Dominion,2,6,109,211,3,9,199,314,L2,1,5,2,4
+Sun Belt,West,Louisiana Tech,7,1,272,143,9,4,433,300,L2,6,0,3,4
+Sun Belt,West,Louisiana,6,2,266,202,9,3,389,279,W4,6,0,3,3
+Sun Belt,West,South Alabama,5,3,254,229,7,5,379,352,W3,5,1,2,4
+Sun Belt,West,Arkansas State,3,5,192,226,5,7,292,320,W1,4,2,1,5
+Sun Belt,West,Southern Mississippi,3,5,233,297,4,8,331,415,W1,2,4,2,4
+Sun Belt,West,Louisiana-Monroe,2,6,150,228,2,10,235,399,L3,0,6,2,4
+Sun Belt,West,Troy,2,6,144,243,4,8,229,329,L4,3,3,1,5
